@@ -26,3 +26,13 @@ The locale generator will generate a new translations file for you:
 ```sh
 $ ember generate locale es
 ```
+
+### Defining Translations at Runtime
+
+If you have a translations API (so you can manage them across apps centrally or so you can deliver only the translations you need), you can add new translations at runtime via the `service:i18n`:
+
+```js
+this.get('i18n').addTranslations('en', {
+  'user.profile.gravatar.help': 'Manage your avatar at gravatar.com.'
+});
+```
