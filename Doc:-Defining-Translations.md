@@ -1,6 +1,6 @@
 ## Defining Translations
 
-Put translation files in `app/locales/[locale]/translations.js`. Each file should export an object. If the values are `Function`s, they will be used as-is. If they are `String`s, they will first be compiled using `util:i18n/compile-translation`. A default Handlebars-like implementation is provided. See [Doc: Overriding Translation Compiler](https://github.com/jamesarosen/ember-i18n/wiki/Doc%3A-Overriding-Translation-Compiler) for more information on overriding the compiler.
+Put translation files in `app/locales/[locale]/translations.js`. Each file should export an object. If the values are `Function`s, they will be used as-is. If they are `String`s, they will first be compiled using `util:i18n/compile-translation`. A default Handlebars-like implementation is provided. See [Overriding the Translation Compiler](https://github.com/jamesarosen/ember-i18n/wiki/Doc%3A-Translation-Compiler#overriding-the-compiler) for information on how to use a custom translation format.
 
 For example,
 
