@@ -25,6 +25,22 @@ These tests don't run initializers, though, so there are two things you may have
  1. set `i18n.locale`
  2. register the `t` helper
 
+```js
+// choose one:
+import tHelper from "ember-i18n/legacy-helper"; // Ember 1.12
+import tHelper from "ember-i18n/helper"; // Ember 1.13+
+
+moduleForComponent('my-component', 'MyComponent', {
+  beforeEach() {
+    // set the locale:
+    this.container.lookup('service:i18n').set('locale', 'xy');
+
+    // register the helper:
+    this.registry.register('helper:t', tHelper);
+  }
+});
+```
+
 ### Unit Tests
 
 Ember-I18n requires many things to be available in the `Registry`, which makes it difficult to use in unit tests. At a minimum, you would have to declare
