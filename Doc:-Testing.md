@@ -41,6 +41,20 @@ moduleForComponent('my-component', 'MyComponent', {
 });
 ```
 
+If using Ember 1.13+, another option is to run the initializer rather than registering the helper:
+
+```js
+import initializer from "my-app/instance-initializers/ember-i18n";
+
+module("foo", {
+  integration: true,
+
+  setup() {
+    initializer.initialize(this);
+  }
+});
+```
+
 ### Unit Tests
 
 Ember-I18n requires many things to be available in the `Registry`, which makes it difficult to use in unit tests. At a minimum, you would have to declare
