@@ -14,6 +14,18 @@ yields
 <h2>Edit User</h2>
 ```
 
+Translating an attribute:
+
+```hbs
+<input name="email" placeholder="{{t 'email.placeholder'}}">
+```
+
+yields
+
+```html
+<input name="email" placeholder="e.g. you@example.com">
+```
+
 A translation based on a bound key:
 
 ```hbs
