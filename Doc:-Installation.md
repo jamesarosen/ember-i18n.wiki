@@ -8,7 +8,7 @@ The following documentation is for v4.0. For documentation on the previous relea
 
 Ember-I18n v4 requires
 
- * Ember v1.10 - v2.x
+ * Ember v1.12 - v2.x
  * Ember-CLI
  * jQuery v1.7 - v2.x
 
