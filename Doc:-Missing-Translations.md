@@ -1,9 +1,9 @@
 ## Missing translations
 
-When `t` is called with a nonexistent key, it returns the result of calling `util:i18n/missing-translation` with the `key` and the `context` as arguments. The default behavior is to return `"Missing translation: [key]"`, but you can customize this by overriding the function. The below example spits out the key along with the values of any arguments that were passed:
+When `t` is called with a nonexistent key, it returns the result of calling `util:i18n/missing-message` with the `key` and the `context` as arguments. The default behavior is to return `"Missing translation: [key]"`, but you can customize this by overriding the function. The below example spits out the key along with the values of any arguments that were passed:
 
 ```js
-// app/utils/i18n/missing-translation:
+// app/utils/i18n/missing-message.js:
 
 export default function(locale, key, context) {
   var values = Object.keys(context).map(function(key) { return context[key]; });
