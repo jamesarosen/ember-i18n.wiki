@@ -3,12 +3,12 @@ In this example, we build a menu that lets users select their language.
 ```js
 // app/language-select/component.js
 import Ember from "ember";
-const { Component, computed } = Ember;
+const { Component, computed, inject } = Ember;
 
 export default Component.extend({
   tagName: 'select',
   classNames: [ 'language-select' ],
-  i18n: Ember.inject.service(),
+  i18n: inject.service(),
   current: computed.readOnly('i18n.locale'),
 
   locales: computed('i18n.locales', function() {
