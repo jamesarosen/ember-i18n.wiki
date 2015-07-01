@@ -27,6 +27,26 @@ The locale generator will generate a new translations file for you:
 $ ember generate locale es
 ```
 
+### Location Fallback
+
+Some apps may wish to apply dialectical differences to a language. For example, "color" in American English, but "colour" in British English. You can do that with a 'region subtag' (see [IETF Language Tag](https://en.wikipedia.org/wiki/IETF_language_tag) for more information):
+
+```js
+// app/locales/en/translations.js
+export default {
+  "favourite.colour": "My favourite colour is {{color}}"
+}};
+
+`` app/locales/en-US/translations.js
+export default {
+  "favourite.colour": "My favorite color is {{color}}"
+}};
+```
+
+Note that the keys have to be the same, just like they do across unrelated languages. Ember-I18n will merge all the translations from the subtag into the parent at runtime, so you only need to specify the overrides.
+
+Ember-I18n supports an arbitrarily deep nesting of these subtags, but it is recommended app developers use only one or two at most.
+
 ### Defining Translations at Runtime
 
 If you have a translations API (so you can manage them across apps centrally or so you can deliver only the translations you need), you can add new translations at runtime via the `service:i18n`:
