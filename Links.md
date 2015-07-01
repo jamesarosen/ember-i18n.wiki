@@ -5,6 +5,7 @@
 ## Related Tools and Projects
 
  * [yahoo/ember-intl](https://github.com/yahoo/ember-intl)
+ * [jcbvm/ember-i18n-editor](https://github.com/jcbvm/ember-i18n-editor)
 
 ## Built With Ember-I18n
 
