@@ -30,7 +30,7 @@ export default {
 };
 ```
 
-### List Available Locales
+### List Available Locales (v4.1.0+)
 
 To get a list of available locales:
 
