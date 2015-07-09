@@ -1,5 +1,3 @@
-## Translating Text
-
 ### `{{t}}` Helper
 
 A simple translation:
@@ -115,3 +113,24 @@ export default Ember.Component.extend({
 
 });
 ```
+
+### Fallback Keys
+
+You can pass additional translation keys in an `Array` under the `default` key. They will be used, in order, if the primary translation is not found.
+
+For example, given the translations
+```js
+{
+  "puppies.cat": "kitty",
+  "puppies.dog": "cub"
+}
+``` 
+
+`i18n.t` will behave as follows:
+```js
+i18n.t('puppies.tiger', { default: 'puppies.cat' }) // => "kitty"
+i18n.t('puppies.wolf', { default: ['puppies.fox', 'puppies.dog'] }) // => "cub"
+i18n.t('puppies.ferret', { default: ['puppies.polecat'] }) // => "Translation Missing: puppet.ferret"
+```
+
+See also [the similar feature in Rails](http://guides.rubyonrails.org/i18n.html#defaults)
