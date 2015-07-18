@@ -34,6 +34,6 @@ export default {
 
 function calculateLocale() {
   // whatever you do to pick a locale for the user:
-  return navigator.language || navigator.userLanguage || 'en-UK';
+  return navigator.language || navigator.userLanguage || 'en-GB';
 }
 ```
