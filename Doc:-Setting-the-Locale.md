@@ -20,4 +20,20 @@ export default Ember.Route.extend({
 });
 ```
 
-Note: if you do this in an initializer and use FastBoot, you probably want to use an [instance-initializer](http://emberjs.com/blog/2015/05/13/ember-1-12-released.html#toc_instance-initializers).
+Note: if you do this in an initializer and use FastBoot, you probably want to use an [instance-initializer](http://emberjs.com/blog/2015/05/13/ember-1-12-released.html#toc_instance-initializers):
+
+```js
+// app/instance-initializers/i18n.js
+
+export default {
+  name: 'i18n',
+  initialize: function({ container }) {
+    container.lookup('service:i18n').setLocale(calculateLocale());
+  }
+}
+
+function calculateLocale() {
+  // whatever you do to pick a locale for the user:
+  return navigator.language || navigator.userLanguage || 'en-UK';
+}
+```
