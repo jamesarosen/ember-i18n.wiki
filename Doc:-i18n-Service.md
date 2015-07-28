@@ -30,7 +30,7 @@ export default {
 };
 ```
 
-If you want the service injected into everything, you can avoid the initializer code by installing [ember-i18n-inject](https://github.com/kellyselden/ember-i18n-inject)
+If you want the service injected into everything, you can avoid the initializer code by installing [ember-i18n-inject](https://github.com/kellyselden/ember-i18n-inject).
 
 ### List Available Locales (v4.1.0+)
 
