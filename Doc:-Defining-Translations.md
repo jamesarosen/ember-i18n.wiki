@@ -37,7 +37,7 @@ export default {
   "favourite.colour": "My favourite colour is {{color}}"
 }};
 
-`` app/locales/en-US/translations.js
+// app/locales/en-US/translations.js
 export default {
   "favourite.colour": "My favorite color is {{color}}"
 }};
