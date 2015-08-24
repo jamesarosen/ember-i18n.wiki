@@ -10,7 +10,7 @@ In this example, we create a `TranslationsFetcherService` and use it to load the
 ```js
 // app/services/translations-fetcher.js
 import Ember from "ember";
-import { request } from "ic-ajax"
+import { request } from "ic-ajax";
 const { Service, keys, inject } = Ember;
 
 const PATH = '/my/api/translations.json';
@@ -34,7 +34,7 @@ export default Service.extend({
 
 Then we use the `beforeModel` hook in `ApplicationRoute` to load the translations before anything else happens in the route:
 
-```
+```js
 // app/application/route.js
 // app/services/tranlations-fetcher.js
 import Ember from "ember";
