@@ -14,6 +14,8 @@ export default Ember.Object.extend({
 });
 ```
 
+Please note that `Ember.inject.service()` is *lazy*, so you won't be able to observe things (e.g. `i18n.locale`) until you cause it to be looked up via `this.get('i18n')`. See [#299](https://github.com/jamesarosen/ember-i18n/issues/299).
+
 If you find yourself needing it in many places, you can declare an injection:
 
 ```js
