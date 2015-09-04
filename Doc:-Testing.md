@@ -60,11 +60,25 @@ module("foo", {
 Ember-I18n requires many things to be available in the `Registry`, which makes it difficult to use in unit tests. At a minimum, you would have to declare
 
 ```js
-needs: [
-  'service:i18n',
-  'helper:t',
-  'locale:xy/translations'
-]
+
+import tHelper from "ember-i18n/helper";
+import localeConfig from 'ember-i18n/config/xy';
+
+moduleForComponent('my-component', 'MyComponent', {
+  needs: [
+    'service:i18n',
+    'util:i18n/missing-message',
+    'util:i18n/compile-template'
+  ],
+  beforeEach() {
+    // set the locale and the config
+    this.container.lookup('service:i18n').set('locale', 'xy');
+    this.registry.register('locale:xy/config', localeConfig);
+    
+    // register t helper
+    this.registry.register('helper:t', tHelper);
+  }
+});
 ```
 
 and then set `i18n.locale` and register the `t` helper.
