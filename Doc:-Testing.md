@@ -57,7 +57,7 @@ module("foo", {
 
 ### Unit Tests
 
-Ember-I18n requires many things to be available in the `Registry`, which makes it difficult to use in unit tests. At a minimum, you would have to declare
+Ember-I18n requires many things to be available in the `Registry`, which makes it difficult to use in unit tests. You would have to declare
 
 ```js
 
@@ -67,6 +67,7 @@ import localeConfig from 'ember-i18n/config/xy';
 moduleForComponent('my-component', 'MyComponent', {
   needs: [
     'service:i18n',
+    'locale:xy/translations',
     'util:i18n/missing-message',
     'util:i18n/compile-template'
   ],
@@ -80,7 +81,5 @@ moduleForComponent('my-component', 'MyComponent', {
   }
 });
 ```
-
-and then set `i18n.locale` and register the `t` helper.
 
 If you find yourself writing lots of unit tests that rely on ember-i18n and find a way to ease this pain, this project would welcome contributions!
