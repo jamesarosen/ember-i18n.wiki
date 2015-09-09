@@ -68,6 +68,7 @@ moduleForComponent('my-component', 'MyComponent', {
   needs: [
     'service:i18n',
     'locale:xy/translations',
+    'locale:xy/config',
     'util:i18n/missing-message',
     'util:i18n/compile-template'
   ],
