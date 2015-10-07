@@ -35,12 +35,12 @@ Some apps may wish to apply dialectical differences to a language. For example, 
 // app/locales/en/translations.js
 export default {
   "favourite.colour": "My favourite colour is {{color}}"
-}};
+};
 
 // app/locales/en-US/translations.js
 export default {
   "favourite.colour": "My favorite color is {{color}}"
-}};
+};
 ```
 
 Note that the keys have to be the same, just like they do across unrelated languages. Ember-I18n will merge all the translations from the subtag into the parent at runtime, so you only need to specify the overrides.
