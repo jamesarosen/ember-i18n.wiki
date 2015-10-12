@@ -11,7 +11,7 @@ In this example, we create a `TranslationsFetcherService` and use it to load the
 // app/services/translations-fetcher.js
 import Ember from "ember";
 import { request } from "ic-ajax";
-const { Service, keys, inject } = Ember;
+const { Service, inject } = Ember;
 
 const PATH = '/my/api/translations.json';
 
@@ -25,7 +25,7 @@ export default Service.extend({
   _addTranslations(json) {
     const i18n = this.get('i18n');
 
-    keys(json).forEach(function(locale) {
+    Object.keys(json).forEach((locale) => {
       i18n.addTranslations(locale, json[locale]);
     });
   }
