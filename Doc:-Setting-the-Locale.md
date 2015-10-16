@@ -28,7 +28,7 @@ Note: if you do this in an initializer and use FastBoot, you probably want to us
 export default {
   name: 'i18n',
   initialize: function({ container }) {
-    container.lookup('service:i18n').setLocale(calculateLocale());
+    container.lookup('service:i18n').set('locale', calculateLocale());
   }
 }
 
