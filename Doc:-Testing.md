@@ -15,7 +15,6 @@ moduleForComponent("my-component", "MyComponent", {
   beforeEach: function() {
     this.set('foo', 'bar');
     this.render('{{#my-component}}{{t "some.foo" foo=bar}}{{/my-component}}');
-    };
   }
 });
 ```
