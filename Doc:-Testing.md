@@ -69,7 +69,8 @@ moduleForComponent('my-component', 'MyComponent', {
     'locale:xy/translations',
     'locale:xy/config',
     'util:i18n/missing-message',
-    'util:i18n/compile-template'
+    'util:i18n/compile-template',
+    'config:environment'
   ],
   beforeEach() {
     // set the locale and the config
