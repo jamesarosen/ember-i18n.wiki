@@ -14,6 +14,7 @@ Override the default by setting `locale` on the `i18n` service:
 // app/routes/application.js
 
 export default Ember.Route.extend({
+  i18n: Ember.inject.service(),
   afterModel: function(user) {
     this.set('i18n.locale', user.get('locale'));
   }
