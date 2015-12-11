@@ -26,7 +26,7 @@ export default {
 
   after: 'ember-i18n',
 
-  initialize: function(_, app) {
+  initialize: function(app) {
     app.inject('model', 'i18n', 'service:i18n')
   }
 };
