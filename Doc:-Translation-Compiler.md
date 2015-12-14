@@ -42,10 +42,10 @@ export default {
 
 ### Overriding the Compiler
 
-You can override the compiler by defining `util:i18n/compile-translation`. For example, if your translation templates use `%{}` to indicate an interpolation, you might do
+You can override the compiler by defining `util:i18n/compile-template`. For example, if your translation templates use `%{}` to indicate an interpolation, you might do
 
 ```js
-// app/utils/i18n/compile-translation.js
+// app/utils/i18n/compile-template.js
 
 const interp = /%\{([^\}]+)\}/g;
 const escape = Ember.Handlebars.Utils.escapeExpression;
