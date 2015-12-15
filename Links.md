@@ -6,6 +6,7 @@
 
  * [yahoo/ember-intl](https://github.com/yahoo/ember-intl)
  * [jcbvm/ember-i18n-editor](https://github.com/jcbvm/ember-i18n-editor)
+ * [kellyselden/ember-i18n-csv](https://github.com/kellyselden/ember-i18n-csv)
 
 ## Built With Ember-I18n
 
