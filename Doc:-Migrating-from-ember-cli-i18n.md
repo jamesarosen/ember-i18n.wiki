@@ -1,4 +1,4 @@
-If you're coming from [dockyard/ember-cli-i18n](github.com/dockyard/ember-cli-i18n), the following list may be helpful. It's not necessarily comprehensive. If you find other changes, please add them here.
+If you're coming from [dockyard/ember-cli-i18n](https://github.com/dockyard/ember-cli-i18n), the following list may be helpful. It's not necessarily comprehensive. If you find other changes, please add them here.
 
  1. for each language you support, move `app/locales/xy.js` to `app/locales/xy/translations.js`
  1. to set the default locale, in `config/environment.js`, set `ENV.i18n = { defaultLocale: 'xy' };`
