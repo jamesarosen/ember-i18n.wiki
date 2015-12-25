@@ -33,3 +33,12 @@ export default Ember.Component.extend({
   {{/each}}
 </select>
 ```
+
+```js
+// app/helpers/is-equal.js
+import Ember from "ember";
+
+export default Ember.Helper.helper(function([leftSide, rightSide]) {
+  return leftSide === rightSide;
+});
+```
