@@ -134,3 +134,26 @@ i18n.t('puppies.ferret', { default: ['puppies.polecat'] }) // => "Translation Mi
 ```
 
 See also [the similar feature in Rails](http://guides.rubyonrails.org/i18n.html#defaults)
+
+### Nesting Translations
+
+You want to use a translated value in other translations. You may try to nest like this:
+
+```js
+"appname": "Application Name",
+"welcome": "Welcome to {{t "appname"}}"
+"copyright: "Copyright 2015. {{t "appname"}}"
+```
+
+This is possible, but not like that. The translation files shouldn't have handlebars logic (other than variable lookups), so you need to do it in two steps:
+
+```hbs
+{{t "welcome" appname=(t "appname")}}
+{{t "copyright" appname=(t "appname")}}
+```
+
+```js
+"appname": "Application Name",
+"welcome": "Welcome to {{appname}}",
+"copyright": "Copyright 2015. {{appname}}"
+```
