@@ -142,7 +142,7 @@ You want to use a translated value in other translations. You may try to nest li
 ```js
 "appname": "Application Name",
 "welcome": "Welcome to {{t 'appname'}}",
-"copyright: "Copyright 2015. {{t 'appname'}}"
+"copyright": "Copyright 2015. {{t 'appname'}}"
 ```
 
 This is possible, but not like that. The translation files shouldn't have handlebars logic (other than variable lookups), so you need to do it in two steps:
