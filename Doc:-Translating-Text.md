@@ -141,7 +141,7 @@ You want to use a translated value in other translations. You may try to nest li
 
 ```js
 "appname": "Application Name",
-"welcome": "Welcome to {{t "appname"}}"
+"welcome": "Welcome to {{t "appname"}}",
 "copyright: "Copyright 2015. {{t "appname"}}"
 ```
 
