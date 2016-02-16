@@ -114,6 +114,14 @@ export default Ember.Component.extend({
 });
 ```
 
+Note that `i18n.t` returns an instance of `Ember.SafeString`, which is perfect for emitting to HTMLBars templates, but may not be what you want in other situations. In that case, you can convert it to a plan string via `'' + i18n.t('...')` or `i18n.t('...').toString()`:
+
+```js
+const i18n = this.get('i18n');
+const tooltipText = i18n.t('my.tooltip');
+this.set('tooltipText', '' + tooltipText);
+```
+
 ### Fallback Keys
 
 You can pass additional translation keys in an `Array` under the `default` key. They will be used, in order, if the primary translation is not found.
