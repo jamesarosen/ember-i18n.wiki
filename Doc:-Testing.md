@@ -60,7 +60,7 @@ Ember-I18n requires many things to be available in the `Registry`, which makes i
 
 ```js
 
-import tHelper from "ember-i18n/helper";
+import tHelper from 'ember-i18n/helper';
 import localeConfig from 'ember-i18n/config/xy';
 
 moduleForComponent('my-component', 'MyComponent', {
