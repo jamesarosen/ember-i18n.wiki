@@ -2,7 +2,21 @@
 
 ### Acceptance Tests
 
-Ember-I18n should work just fine with tests that call `startApp`.
+Ember-I18n should work just fine with tests that call `startApp`. The library provides some test helpers that you can use in acceptance tests:
+
+```js
+import './ember-i18n/test-helpers';
+
+test('can write a blog post', function(assert) {
+  visit('/posts/new');
+
+  andThen(function() {
+    expectTranslation('.header', 'blogPost.create');
+  });
+
+  fillIn(t('blogPost.title'), '37 Cheeses You Will Love');
+});
+```
 
 ### Integration Tests
 
