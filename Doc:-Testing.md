@@ -102,4 +102,6 @@ moduleForComponent('my-component', 'MyComponent', {
 });
 ```
 
+(This assumes you're testing in locale `xy`. For the most part, you'll probably want to test in your default locale.)
+
 If you find yourself writing lots of unit tests that rely on ember-i18n and find a way to ease this pain, this project would welcome contributions!
