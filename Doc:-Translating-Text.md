@@ -96,7 +96,7 @@ The macro relies on `this.get('i18n')` being the `service:i18n`. See [Doc: i18n 
 
 ### `i18n.t`
 
-If the neither the helper nor the macro works for your use-case, you can use the i18n service directly:
+If neither the helper nor the macro works for your use-case, you can use the i18n service directly:
 
 ```js
 export default Ember.Component.extend({
