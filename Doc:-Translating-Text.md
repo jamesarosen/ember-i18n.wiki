@@ -114,7 +114,7 @@ export default Ember.Component.extend({
 });
 ```
 
-Note that `i18n.t` returns an instance of `Ember.SafeString`, which is perfect for emitting to HTMLBars templates, but may not be what you want in other situations. In that case, you can convert it to a plan string via `'' + i18n.t('...')` or `i18n.t('...').toString()`:
+Note that `i18n.t` returns an instance of `Ember.SafeString`, which is perfect for emitting to HTMLBars templates, but may not be what you want in other situations. In that case, you can convert it to a plain string via `'' + i18n.t('...')` or `i18n.t('...').toString()`:
 
 ```js
 const i18n = this.get('i18n');
