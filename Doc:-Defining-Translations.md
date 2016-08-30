@@ -37,13 +37,13 @@ export default {
   "favourite.colour": "My favourite colour is {{color}}"
 };
 
-// app/locales/en-US/translations.js
+// app/locales/en-us/translations.js
 export default {
   "favourite.colour": "My favorite color is {{color}}"
 };
 ```
 
-Note that the keys have to be the same, just like they do across unrelated languages. Ember-I18n will merge all the translations from the subtag into the parent at runtime, so you only need to specify the overrides.
+Note that the keys have to be the same, just like they do across unrelated languages. Ember-I18n will merge all the translations from the subtag into the parent at runtime, so you only need to specify the overrides. At this time, the region subtag must be lowercase (`en-us`, not `en-US`) otherwise your translations will not be loaded properly.
 
 Ember-I18n supports an arbitrarily deep nesting of these subtags, but it is recommended app developers use only one or two at most.
 
