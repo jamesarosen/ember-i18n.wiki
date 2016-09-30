@@ -15,7 +15,7 @@ yields
 Translating an attribute:
 
 ```hbs
-<input name="email" placeholder={{t "login.email-placeholder"}}>
+<input name="email" placeholder=(t "login.email-placeholder")>
 ```
 
 yields
