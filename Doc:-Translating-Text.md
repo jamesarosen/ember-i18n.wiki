@@ -18,7 +18,7 @@ Translating an attribute:
 <input name="email" placeholder={{t "login.email-placeholder"}}>
 ```
 
-or an attribute inside an handlebar input:
+or an attribute inside an handlebars input:
 
 ```hbs
 {{input name="email" placeholder=(t "login.email-placeholder")}}
