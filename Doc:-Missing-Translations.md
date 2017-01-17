@@ -21,5 +21,5 @@ When a missing translation is encountered, a `missing` event is also triggered o
 ```js
 i18n.on('missing', function(locale, key, context) {
   Ember.Logger.warn("Missing translation: " + key);
-};
+});
 ```
