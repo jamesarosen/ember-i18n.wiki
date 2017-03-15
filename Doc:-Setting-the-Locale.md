@@ -29,12 +29,16 @@ Note: if you do this in an initializer and use FastBoot, you probably want to us
 export default {
   name: 'i18n',
   initialize: function({ container }) {
-    container.lookup('service:i18n').set('locale', calculateLocale());
+    let i18n = container.lookup('service:i18n');
+    
+    i18n.set('locale', calculateLocale(i18n.get('locales')));
   }
 }
 
-function calculateLocale() {
+function calculateLocale(locales) {
   // whatever you do to pick a locale for the user:
-  return navigator.language || navigator.userLanguage || 'en-GB';
+  const language = navigator.language || navigator.userLanguage;
+
+  return  locales.includes(language) ? language : 'en-GB';
 }
 ```
