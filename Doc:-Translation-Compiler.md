@@ -47,7 +47,7 @@ You can override the compiler by defining `util:i18n/compile-template`. For exam
 ```js
 // app/utils/i18n/compile-template.js
 
-const interp = /%\{([^\}]+)\}/g;
+const interp = /%\{\s*(.*?)\s*\}/g;
 const escape = Ember.Handlebars.Utils.escapeExpression;
 const get = Ember.get;
 
