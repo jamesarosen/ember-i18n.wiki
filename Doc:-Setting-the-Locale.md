@@ -37,7 +37,7 @@ export default {
 
 function calculateLocale(locales) {
   // whatever you do to pick a locale for the user:
-  const language = navigator.language || navigator.userLanguage;
+  const language = navigator.languages[0] || navigator.language || navigator.userLanguage;
 
   return  locales.includes(language.toLowerCase()) ? language : 'en-GB';
 }
