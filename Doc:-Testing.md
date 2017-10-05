@@ -51,10 +51,10 @@ import tHelper from "ember-i18n/helper"; // Ember 1.13+
 moduleForComponent('my-component', 'MyComponent', {
   beforeEach() {
     // set the locale:
-    this.container.lookup('service:i18n').set('locale', 'xy');
+    Ember.getOwner(this).lookup('service:i18n').set('locale', 'xy');
 
     // register the helper:
-    this.registry.register('helper:t', tHelper);
+    this.register('helper:t', tHelper);
   }
 });
 ```
@@ -78,7 +78,6 @@ module("foo", {
 Ember-I18n requires many things to be available in the `Registry`, which makes it difficult to use in unit tests. You would have to declare
 
 ```js
-
 import tHelper from 'ember-i18n/helper';
 import localeConfig from 'ember-i18n/config/xy';
 
@@ -93,11 +92,11 @@ moduleForComponent('my-component', 'MyComponent', {
   ],
   beforeEach() {
     // set the locale and the config
-    this.container.lookup('service:i18n').set('locale', 'xy');
-    this.registry.register('locale:xy/config', localeConfig);
+    Ember.getOwner(this).lookup('service:i18n').set('locale', 'xy');
+    this.register('locale:xy/config', localeConfig);
     
     // register t helper
-    this.registry.register('helper:t', tHelper);
+    this.register('helper:t', tHelper);
   }
 });
 ```
