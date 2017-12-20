@@ -1,6 +1,39 @@
 ## Testing
 
-### Acceptance Tests
+### New Acceptance and Integration tests (`setupRenderingTest`/`setupApplicationTest`)
+
+If you are using the integration tests proposed [RFC #232](https://github.com/emberjs/rfcs/pull/232) and the new acceptance tests proposed in [RFC #268](https://github.com/emberjs/rfcs/pull/268) (both available in `ember-qunit` 4.2.1 or greater, then you can import add `import { t } from 'ember-i18n/test-support';` and use it in your tests.
+
+Example:
+```js
+import { module, test } from 'qunit';
+import { render } from '@ember/test-helpers';
+import { setupRenderingTest } from 'ember-qunit';
+import hbs from 'htmlbars-inline-precompile';
+import { t } from 'ember-i18n/test-support';
+
+module('Integration | my-component', function(hooks){
+  setupRenderingTest(hooks);
+
+  test('it has the right heading', async function(assert) {
+    await render(hbs`{{my-component}}`);
+    assert.equal(this.element.querySelector('#heading').textContent, t('loc.headings.my-section'));
+  });
+});
+```
+
+You might want to take a look to [QUnit Dom](https://github.com/simplabs/qunit-dom), to make assertions more readable:
+
+```js
+  // ...
+
+  test('it has the right heading', async function(assert) {
+    await render(hbs`{{my-component}}`);
+    assert.dom('#heading').hasText(t('loc.headings.my-section'));
+  });
+```
+
+### Old Acceptance Tests
 
 Ember-I18n should work just fine with tests that call `startApp`.
 
