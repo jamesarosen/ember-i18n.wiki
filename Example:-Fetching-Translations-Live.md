@@ -36,7 +36,7 @@ Then we use the `beforeModel` hook in `ApplicationRoute` to load the translation
 
 ```js
 // app/application/route.js
-// app/services/tranlations-fetcher.js
+// app/services/translations-fetcher.js
 import Ember from "ember";
 const { Route, inject } = Ember;
 
