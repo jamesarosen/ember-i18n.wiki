@@ -43,7 +43,7 @@ function calculateLocale(locales) {
 }
 ```
 
-Note: after deprecation of [container](https://www.emberjs.com/deprecations/v2.x/#toc_ember-applicationinstance-container), you will need to replace: 
+Note: after deprecation of [container](https://www.emberjs.com/deprecations/v2.x/#toc_ember-applicationinstance-container), to make it work on Ember >= 3.3, you will need to replace: 
 
 ```js
   initialize: function({ container }) {
