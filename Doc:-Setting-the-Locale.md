@@ -42,3 +42,17 @@ function calculateLocale(locales) {
   return  locales.includes(language.toLowerCase()) ? language : 'en-GB';
 }
 ```
+
+Note: after deprecation of [container](https://www.emberjs.com/deprecations/v2.x/#toc_ember-applicationinstance-container), you will to replace: 
+
+```js
+  initialize: function({ container }) {
+    let i18n = container.lookup('service:i18n');
+```
+
+By:
+
+```js
+  initialize: function(appInstance) {
+    let i18n = appInstance.lookup('service:i18n');
+```
